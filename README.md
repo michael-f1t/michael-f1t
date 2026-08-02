@@ -1,4 +1,5 @@
 ## Hi there 👋
+[![Codewars Badge](https://www.codewars.com/users/maxi_/badges/large)](https://www.codewars.com/users/maxi_)
 
 <!--
 **michael-f1t/michael-f1t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
